@@ -1,3 +1,4 @@
+# iTerm2 and Zsh
 1. Install iTerm2
 2. Install Homebrew
     * Run this in your terminal: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
@@ -25,3 +26,8 @@
 12. Download [color scheme](https://github.com/BaasNiel/dot-files/blob/master/custom.itermcolors) and import it into iterm
     * Preferences -> Profiles -> Colors -> Color Presets -> Import
     * Be sure to select the theme after you have imported it.
+
+# Ruby
+1. Install [rbenv](https://github.com/rbenv/rbenv#installation)
+2. Install [ruby-build](https://github.com/rbenv/ruby-build)
+3. Run `rbenv install 2.3.1`
