@@ -27,10 +27,18 @@
     * Preferences -> Profiles -> Colors -> Color Presets -> Import
     * Be sure to select the theme after you have imported it.
 
+# Postgres
+I recommend [Postgres.app](https://postgresapp.com). It's very easy to set up and manage your Postgres install. They have very good setup instructions on their site.
+
 # Ruby
 1. Install [rbenv](https://github.com/rbenv/rbenv#installation). Be sure to follow all instructions here.
 2. Install [ruby-build](https://github.com/rbenv/ruby-build)
 3. Run `rbenv install 2.3.1`
+
+# Rails
+1. A great tutorial for many things, not just Rails, [here](http://installrails.com/steps/install_rails).
+    * This links to rails install, but move back and forth in the wizard for other stuff.
+2. For db setup you can run `rails db:create db:migrate db:seed db:fixtures:load`
 
 # Ember-Cli
 1. Install Node Version Manager (nvm): `brew install nvm`
