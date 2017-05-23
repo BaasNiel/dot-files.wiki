@@ -28,6 +28,13 @@
     * Be sure to select the theme after you have imported it.
 
 # Ruby
-1. Install [rbenv](https://github.com/rbenv/rbenv#installation)
+1. Install [rbenv](https://github.com/rbenv/rbenv#installation). Be sure to follow all instructions here.
 2. Install [ruby-build](https://github.com/rbenv/ruby-build)
 3. Run `rbenv install 2.3.1`
+
+# Ember-Cli
+1. Install Node Version Manager (nvm): `brew install nvm`
+    * Be sure to read the output of Homebrew for instructions on how to get it to work with your terminal.
+2. `nvm install 7` This installs npm.
+3. `npm install -g ember-cli`
+4. `npm install -g bower`
