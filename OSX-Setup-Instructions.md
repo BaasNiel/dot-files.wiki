@@ -30,6 +30,8 @@
 # Postgres
 I recommend [Postgres.app](https://postgresapp.com). It's very easy to set up and manage your Postgres install. They have very good setup instructions on their site.
 
+You may want to run `brew install postgres`. You will still use Postgres.app for your day-to-day Postgres stuff, but Homebrew will add missing header files that you may need for certain Ruby gems.
+
 # Ruby
 1. Install [rbenv](https://github.com/rbenv/rbenv#installation). Be sure to follow all instructions here.
 2. Install [ruby-build](https://github.com/rbenv/ruby-build)
