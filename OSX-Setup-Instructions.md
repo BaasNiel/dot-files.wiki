@@ -46,3 +46,8 @@ I recommend [Postgres.app](https://postgresapp.com). It's very easy to set up an
 2. `nvm install 7` This installs npm.
 3. `npm install -g ember-cli`
 4. `npm install -g bower`
+
+# Gems and other commands
+* `npm install`
+* `bower intall`
+* `gem install bundler && bundle install`
