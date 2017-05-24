@@ -42,6 +42,21 @@ You may want to run `brew install postgres`. You will still use Postgres.app for
     * This links to rails install, but move back and forth in the wizard for other stuff.
 2. For db setup you can run `rails db:create db:migrate db:seed db:fixtures:load`
 
+# Go
+1. `brew install go`
+1. `cd ~ && mkdir -p GOPATH/src/github.com/greengain`
+2. Put the following into .zshrc
+    ```
+    export GOPATH=$HOME/GOPATH
+    # default GO Path props ~/go
+    export PATH="$PATH:$GOPATH/bin"
+    ```
+3. New terminal session. 
+4. `cd $GOPATH/src/github.com/greengain && git clone git@github.com:greengain/digidata-services-workbooks.git`
+5. `go get -u github.com/golang/dep/cmd/dep`
+6. `dep ensure -update`
+7. To run Go: `go run main/*.go` in the repo
+
 # Ember-Cli
 1. Install Node Version Manager (nvm): `brew install nvm`
     * Be sure to read the output of Homebrew for instructions on how to get it to work with your terminal.
