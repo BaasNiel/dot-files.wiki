@@ -19,6 +19,6 @@
 
 3. Enable/install the postgis extension: `create extension postgis;`
 
-4. Run the import from an existing dump: `psql -U postgres -f path/to/file.dump` -d dbname`
+4. Run the import from an existing dump: `psql -U postgres -f path/to/file.dump -d dbname`
 
 Note: If your db is compressed, a good command line tool on macOS is p7zip: `brew install p7zip`. Extract with `7z x archive.7z`
