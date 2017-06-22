@@ -2,10 +2,9 @@
 1. Create a digilex role in Postgres:
     ```
     CREATE ROLE digilex LOGIN
-      ENCRYPTED PASSWORD 'md5eb3794038fbc3bd9fa21c6c9301caa70'
+      ENCRYPTED PASSWORD 'password in password manager'
       NOSUPERUSER INHERIT NOCREATEDB NOCREATEROLE NOREPLICATION;
     ```
-    At the moment I have no idea what that password actually is ¯\\_(ツ)_/¯
 
 2. This command will drop any open connections, drop the digilex db, recreate it and set the search paths: 
     ```
