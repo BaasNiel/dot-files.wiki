@@ -1,5 +1,7 @@
 _This is a newer version of stuff to do in order for the local CW setup to run. It was written by Pierre. I suspect there are still things missing; I didn't test this from scratch_
 
+**_Oh and I didn't bother to format this. Get over it_**
+
 * Install Ubuntu - change from SATA to ADHP (or something)
 * Install Sublime
 * Install Sublime Merge
